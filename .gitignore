@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated training artifacts
+checkpoints/
+outputs/
+feature_cache/
+*.pt
+*.npy
+
+# Raw corpora are obtained from their official sources
+data/l2arctic_extracted/
+data/LibriSpeech/
+data/librispeech_audio/

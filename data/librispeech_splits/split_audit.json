@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "sizes": {
+    "train": 2260,
+    "val": 1100,
+    "test": 1135
+  },
+  "speaker_overlaps": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": []
+  },
+  "source_id_overlaps": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": []
+  },
+  "path_overlaps": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": []
+  },
+  "audio_hash_overlaps": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": []
+  },
+  "gender_counts": {
+    "train": {
+      "male": 1111,
+      "female": 1149
+    },
+    "val": {
+      "female": 555,
+      "male": 545
+    },
+    "test": {
+      "female": 572,
+      "male": 563
+    }
+  },
+  "speaker_counts": {
+    "train": 125,
+    "val": 62,
+    "test": 64
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "full": {
+    "Arabic": {
+      "wer": 0.0883,
+      "cer": 0.0399,
+      "ser": 0.4488,
+      "per": 0.0443,
+      "wil": 0.1539,
+      "bertscore_f1": 0.977,
+      "num_samples": 1132
+    },
+    "Hindi": {
+      "wer": 0.0964,
+      "cer": 0.0493,
+      "ser": 0.3846,
+      "per": 0.0525,
+      "wil": 0.1448,
+      "bertscore_f1": 0.9829,
+      "num_samples": 1131
+    },
+    "Korean": {
+      "wer": 0.0653,
+      "cer": 0.0295,
+      "ser": 0.3625,
+      "per": 0.0314,
+      "wil": 0.1152,
+      "bertscore_f1": 0.9842,
+      "num_samples": 1131
+    },
+    "Mandarin": {
+      "wer": 0.0908,
+      "cer": 0.0436,
+      "ser": 0.462,
+      "per": 0.046,
+      "wil": 0.1545,
+      "bertscore_f1": 0.9787,
+      "num_samples": 1132
+    },
+    "Native": {
+      "wer": 0.0368,
+      "cer": 0.0122,
+      "ser": 0.5806,
+      "per": 0.0129,
+      "wil": 0.0658,
+      "bertscore_f1": 0.9885,
+      "num_samples": 1135
+    },
+    "Spanish": {
+      "wer": 0.0677,
+      "cer": 0.0272,
+      "ser": 0.3696,
+      "per": 0.0318,
+      "wil": 0.1195,
+      "bertscore_f1": 0.9834,
+      "num_samples": 1131
+    },
+    "Vietnamese": {
+      "wer": 0.2136,
+      "cer": 0.1087,
+      "ser": 0.7553,
+      "per": 0.1246,
+      "wil": 0.3526,
+      "bertscore_f1": 0.9505,
+      "num_samples": 1132
+    },
+    "overall": {
+      "wer": 0.0771,
+      "cer": 0.0347,
+      "ser": 0.4806,
+      "per": 0.0383,
+      "wil": 0.1328,
+      "bertscore_f1": 0.9779,
+      "num_samples": 7924
+    }
+  },
+  "task4_baseline": null
+}

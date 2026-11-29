@@ -1,0 +1,162 @@
+{
+  "seed": 42,
+  "model_name": "openai/whisper-small",
+  "languages": [
+    "arabic",
+    "mandarin",
+    "hindi",
+    "korean",
+    "spanish",
+    "vietnamese"
+  ],
+  "language_to_id": {
+    "arabic": 0,
+    "mandarin": 1,
+    "hindi": 2,
+    "korean": 3,
+    "spanish": 4,
+    "vietnamese": 5
+  },
+  "num_language_classes": 6,
+  "speaker_metadata": {
+    "ABA": {
+      "language": "arabic",
+      "gender": "male"
+    },
+    "SKA": {
+      "language": "arabic",
+      "gender": "female"
+    },
+    "YBAA": {
+      "language": "arabic",
+      "gender": "male"
+    },
+    "ZHAA": {
+      "language": "arabic",
+      "gender": "female"
+    },
+    "BWC": {
+      "language": "mandarin",
+      "gender": "male"
+    },
+    "LXC": {
+      "language": "mandarin",
+      "gender": "female"
+    },
+    "NCC": {
+      "language": "mandarin",
+      "gender": "female"
+    },
+    "TXHC": {
+      "language": "mandarin",
+      "gender": "male"
+    },
+    "ASI": {
+      "language": "hindi",
+      "gender": "male"
+    },
+    "RRBI": {
+      "language": "hindi",
+      "gender": "male"
+    },
+    "SVBI": {
+      "language": "hindi",
+      "gender": "female"
+    },
+    "TNI": {
+      "language": "hindi",
+      "gender": "female"
+    },
+    "HJK": {
+      "language": "korean",
+      "gender": "female"
+    },
+    "HKK": {
+      "language": "korean",
+      "gender": "male"
+    },
+    "YDCK": {
+      "language": "korean",
+      "gender": "female"
+    },
+    "YKWK": {
+      "language": "korean",
+      "gender": "male"
+    },
+    "EBVS": {
+      "language": "spanish",
+      "gender": "male"
+    },
+    "ERMS": {
+      "language": "spanish",
+      "gender": "male"
+    },
+    "MBMPS": {
+      "language": "spanish",
+      "gender": "female"
+    },
+    "NJS": {
+      "language": "spanish",
+      "gender": "female"
+    },
+    "HQTV": {
+      "language": "vietnamese",
+      "gender": "male"
+    },
+    "PNV": {
+      "language": "vietnamese",
+      "gender": "female"
+    },
+    "THV": {
+      "language": "vietnamese",
+      "gender": "female"
+    },
+    "TLV": {
+      "language": "vietnamese",
+      "gender": "male"
+    }
+  },
+  "split_speakers": {
+    "train": [
+      "ABA",
+      "ASI",
+      "BWC",
+      "ERMS",
+      "HJK",
+      "HKK",
+      "HQTV",
+      "LXC",
+      "MBMPS",
+      "PNV",
+      "SKA",
+      "SVBI"
+    ],
+    "val": [
+      "EBVS",
+      "NCC",
+      "RRBI",
+      "THV",
+      "YBAA",
+      "YDCK"
+    ],
+    "test": [
+      "NJS",
+      "TLV",
+      "TNI",
+      "TXHC",
+      "YKWK",
+      "ZHAA"
+    ]
+  },
+  "prompt_disjoint": false,
+  "prompt_ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "split_sizes": {
+    "train": 13417,
+    "val": 6661,
+    "test": 6789
+  }
+}

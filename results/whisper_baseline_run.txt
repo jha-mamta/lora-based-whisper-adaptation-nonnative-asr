@@ -1,0 +1,59 @@
+MirrorSpeech Task 4 zero-shot baseline | root: <PROJECT_ROOT>
+train: 15,677 samples | {'arabic': 2103, 'hindi': 2263, 'korean': 2262, 'mandarin': 2261, 'spanish': 2264, 'vietnamese': 2264, 'native': 2260}
+val: 7,761 samples | {'arabic': 1130, 'hindi': 1130, 'korean': 1131, 'mandarin': 1131, 'spanish': 1007, 'vietnamese': 1132, 'native': 1100}
+test: 7,924 samples | {'arabic': 1132, 'hindi': 1131, 'korean': 1131, 'mandarin': 1132, 'spanish': 1131, 'vietnamese': 1132, 'native': 1135}
+All local audio paths, per-class counts, and speaker-disjoint splits verified.
+Device: cuda:1 | beams: 5 | batch: 32 | workers: 4
+Features: <PROJECT_ROOT>/feature_cache/test_features_float16.npy
+Batch 1/248 | elapsed 0.3 min | ETA 80.9 min
+Batch 11/248 | elapsed 0.9 min | ETA 18.9 min
+Batch 21/248 | elapsed 1.5 min | ETA 15.8 min
+Batch 31/248 | elapsed 2.0 min | ETA 14.3 min
+Batch 41/248 | elapsed 2.6 min | ETA 13.4 min
+Batch 51/248 | elapsed 3.2 min | ETA 12.5 min
+Batch 61/248 | elapsed 3.8 min | ETA 11.8 min
+Batch 71/248 | elapsed 4.5 min | ETA 11.1 min
+Batch 81/248 | elapsed 5.0 min | ETA 10.4 min
+Batch 91/248 | elapsed 5.7 min | ETA 9.8 min
+Batch 101/248 | elapsed 6.2 min | ETA 9.1 min
+Batch 111/248 | elapsed 6.8 min | ETA 8.4 min
+Batch 121/248 | elapsed 7.4 min | ETA 7.8 min
+Batch 131/248 | elapsed 8.0 min | ETA 7.2 min
+Batch 141/248 | elapsed 8.7 min | ETA 6.6 min
+Batch 151/248 | elapsed 9.3 min | ETA 6.0 min
+Batch 161/248 | elapsed 9.9 min | ETA 5.3 min
+Batch 171/248 | elapsed 10.4 min | ETA 4.7 min
+Batch 181/248 | elapsed 11.1 min | ETA 4.1 min
+Batch 191/248 | elapsed 11.7 min | ETA 3.5 min
+Batch 201/248 | elapsed 12.4 min | ETA 2.9 min
+Batch 211/248 | elapsed 13.0 min | ETA 2.3 min
+Batch 221/248 | elapsed 14.5 min | ETA 1.8 min
+Batch 231/248 | elapsed 16.2 min | ETA 1.2 min
+Batch 241/248 | elapsed 17.9 min | ETA 0.5 min
+Batch 248/248 | elapsed 19.0 min | ETA 0.0 min
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+BERTScore unavailable: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like roberta-large is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+Arabic {"wer": 0.1159, "cer": 0.0578, "ser": 0.5239, "wil": 0.1976, "per": 0.0538, "bertscore_f1": null, "num_samples": 1132}
+Mandarin {"wer": 0.1213, "cer": 0.0637, "ser": 0.5486, "wil": 0.2008, "per": 0.0583, "bertscore_f1": null, "num_samples": 1132}
+Hindi {"wer": 0.0947, "cer": 0.045, "ser": 0.466, "wil": 0.1616, "per": 0.0413, "bertscore_f1": null, "num_samples": 1131}
+Korean {"wer": 0.0908, "cer": 0.0463, "ser": 0.458, "wil": 0.1553, "per": 0.0401, "bertscore_f1": null, "num_samples": 1131}
+Spanish {"wer": 0.091, "cer": 0.0416, "ser": 0.4447, "wil": 0.1574, "per": 0.0399, "bertscore_f1": null, "num_samples": 1131}
+Vietnamese {"wer": 0.2744, "cer": 0.1399, "ser": 0.8322, "wil": 0.4404, "per": 0.1503, "bertscore_f1": null, "num_samples": 1132}
+Native {"wer": 0.0373, "cer": 0.0157, "ser": 0.57, "wil": 0.0645, "per": 0.0147, "bertscore_f1": null, "num_samples": 1135}
+overall {"wer": 0.094, "cer": 0.0457, "ser": 0.5491, "wil": 0.1615, "per": 0.0444, "bertscore_f1": null, "num_samples": 7924}
+Metrics: <PROJECT_ROOT>/checkpoints/task4_baseline_7class_full_b5_20261007_164204_331327_metrics.json
+Predictions: <PROJECT_ROOT>/checkpoints/task4_baseline_7class_full_b5_20261007_164204_331327_predictions.jsonl
